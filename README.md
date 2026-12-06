@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F172A,50:172554,100:1E3A8A&height=180&section=header&text=CHINTHA%20SAI%20CHARAN&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS%20%7C%20AI&descSize=16&descAlignY=68" width="100%" />
 
-</div>
+
 ### Software Engineering | Backend Engineering | Distributed Systems
 
 **Java · Spring Boot · Microservices · Algorithms · Cloud **
