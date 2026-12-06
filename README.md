@@ -39,8 +39,9 @@ I work primarily with Java and the Spring ecosystem, building backend applicatio
 
 I'm also working at the intersection of backend engineering and artificial intelligence, exploring how Spring AI, Large Language Models and Retrieval-Augmented Generation can be integrated into practical software applications.
 
-**Academic Details**
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:1E3A8A&height=45&text=Academic%20Details&fontSize=20&fontColor=FFFFFF&fontAlignY=52" width="600" />
 
 | Detail | Information |
 | :--- | :--- |
@@ -51,6 +52,8 @@ I'm also working at the intersection of backend engineering and artificial intel
 | **Academic Period** | 2024–2028 |
 | **CGPA** | 9.38 / 10 |
 | **Primary Language** | Java |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:1E3A8A&height=6" width="600" />
 
 </div>
 
